@@ -1,0 +1,6 @@
+{
+  "name": "CommSys Lab — Interactive Communication Systems Platform",
+  "description": "Interactive communication systems learning, block-diagram simulation, and multi-domain signal analysis laboratory covering AM, DSB-SC, SSB, VSB, FM, PM, channel link budgets, and demodulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
